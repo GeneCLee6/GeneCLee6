@@ -2,7 +2,7 @@
 
 **AI Engineer & Full-Stack Developer in Melbourne.** I build LLM applications and the engineering around them: guardrails, evaluations, streaming, idempotent workflows and cost limits, so an unreliable model can be trusted in production.
 
-5+ years in IT across a Master of IT, commercial web development and LLM applications. Most of my work is in TypeScript, React and Node.js, on Cloudflare Workers and Vercel.
+Master of IT, with 2+ years of hands-on development experience, including commercial web applications and AI products. Most of my work is in TypeScript, React and Node.js, on Cloudflare Workers and Vercel.
 
 ## Featured projects
 
